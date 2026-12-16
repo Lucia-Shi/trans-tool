@@ -6,6 +6,11 @@
 
 from deep_translator import MyMemoryTranslator
 
-text = "今天天气很好"
-print("EN:", MyMemoryTranslator(source='zh-CN', target='en-US').translate(text))
-print("KO:", MyMemoryTranslator(source='zh-CN', target='ko-KR').translate(text))
+while True:
+    text = input("输入句子（quit 退出）: ")
+    if text == "quit":
+        break
+    print("EN:", MyMemoryTranslator(
+        source='zh-CN', target='en-US').translate(text))
+    print("KO:", MyMemoryTranslator(
+        source='zh-CN', target='ko-KR').translate(text))
